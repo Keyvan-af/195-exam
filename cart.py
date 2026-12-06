@@ -19,3 +19,6 @@ def item_count(cart):
 
 def cheapest_price(prices):
     return min(prices.values())
+
+def apply_tax(total, rate):
+    return round(total * (1 + rate/100), 2)
